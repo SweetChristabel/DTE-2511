@@ -1,0 +1,7 @@
+Dune;Frank Herbert;1965;Novel
+Python 101;Mike Driscoll;2020;Textbook
+The Hobbit;J.R.R. Tolkien;1937;Novel
+Feil linje uten nok felt
+Brutt årstall;Ukjent;årstall;Novel
+Ukjent type;Forfatter;2000;Comic
+;Mangler tittel;1999;Novel
